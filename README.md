@@ -70,4 +70,4 @@ Visual representation of AQI distribution across regions for spatial analysis.
 
 ## 📷 Dashboard Preview
 
-> 
+>![Air_Quality_Report](./Air%20Quality%20Report.png)
